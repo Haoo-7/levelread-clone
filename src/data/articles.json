@@ -1,5 +1,279 @@
 [
  {
+  "slug": "the-gambia-votes-with-glass-marbles",
+  "title": "The Gambia Votes With Glass Marbles",
+  "summary": "A bell rings when a voter drops a marble into a candidate's drum.",
+  "date": 1796889600000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/1796355525049-cover.png",
+  "originalUrl": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+  "reads": 879,
+  "levels": {
+   "1": {
+    "content": "The Gambia is a country in West Africa. It plans to choose its next president on December 5. People there vote with small glass balls called marbles. Each voter gets one marble.\n\nVoters go behind a curtain. There is one metal drum for each person who wants to be president. Each drum has a photo on it. Voters find the photo of the person they want to vote for. They drop the marble into that drum. A bell rings when the marble falls in.\n\nAfter voting ends, workers count the marbles. Each marble counts as one vote. The system began in 1960. It helped people who could not read take part in elections.",
+    "vocabulary": [
+     {
+      "word": "marble",
+      "definition": "A small, hard ball, usually made of glass."
+     },
+     {
+      "word": "curtain",
+      "definition": "A piece of cloth that hangs down and blocks the view."
+     },
+     {
+      "word": "drum",
+      "definition": "Here, a large round metal container."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What does a voter drop into a drum?",
+      "options": [
+       "A glass marble.",
+       "A metal coin.",
+       "A small card."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/the-gambia-votes-with-glass-marbles/level-1/64f43b0d7d110428cc260aa5c08a054785a54c5383e2ce0c55805dac66941109.mp3"
+   },
+   "2": {
+    "content": "The Gambia is due to hold a presidential election on December 5, 2026. Around 1.14 million people are eligible to vote. The country uses glass marbles in place of paper ballots, a method it introduced in 1960 when many people could not read or write.\n\nAt the polling station, officials check each person's identity and registration before handing them one marble. In a private voting area, there is a metal drum for each candidate. Voters use photos or other signs on the drums to identify the candidates. When a voter drops a marble into a drum, it hits a bell. Officials can hear a vote being cast while the voter's choice stays private.\n\nOnce voting ends, officials open the drums and sort the marbles into trays with one hole per marble. Each marble counts as one vote. The approach is easy to use without reading, but a long list of candidates means more drums to transport and set up.",
+    "vocabulary": [
+     {
+      "word": "eligible",
+      "definition": "Allowed to do something because you meet the rules."
+     },
+     {
+      "word": "ballots",
+      "definition": "Forms or tools that people use to record their votes."
+     },
+     {
+      "word": "registration",
+      "definition": "The record showing someone has signed up to take part."
+     },
+     {
+      "word": "candidate",
+      "definition": "A person trying to win an election."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "How can voters tell which drum belongs to which candidate?",
+      "options": [
+       "They check the colour of the marble they get.",
+       "They look at the photos or signs on the drums.",
+       "They listen for a different bell before voting."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "What happens to the marbles after voting ends?",
+      "options": [
+       "Officials put them in trays to count them.",
+       "Officials weigh them inside the drums.",
+       "Officials return them to the voters."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/the-gambia-votes-with-glass-marbles/level-2/17c723fa02b54e3c74aa8a0397bf9ef0247cffb849378e85e2512146eb6161f3.mp3"
+   },
+   "3": {
+    "content": "Around 1.14 million people are eligible to vote in The Gambia's presidential election, scheduled for December 5, 2026. The West African country records votes with glass marbles. The method dates to 1960, when more people were becoming eligible to vote and conventional paper ballots could be difficult for citizens who could not read or write.\n\nOfficials check each person's identity and registration and issue a single marble. Behind a curtain stands a separate metal drum for each candidate. Photographs, colours and symbols help voters find the right drum. A dropped marble strikes a bell inside. This gives officials an audible signal that a vote was cast, while the curtain keeps the choice private.\n\nAfter the polls close, officials empty the drums and count each candidate's marbles in trays with one hole per marble. Each marble represents one vote, so there are no handwritten marks to interpret. The system is familiar to voters and requires neither reading nor experience with electronic devices.\n\nThe drums also create practical constraints. More candidates mean more containers to transport and more space to set them out. The system offers fewer ways to cast a deliberately blank ballot. A method can remove one barrier to participation and still present logistical challenges.",
+    "vocabulary": [
+     {
+      "word": "conventional",
+      "definition": "Following a method that is common or widely accepted."
+     },
+     {
+      "word": "audible",
+      "definition": "Clear or loud enough to be heard."
+     },
+     {
+      "word": "interpret",
+      "definition": "To decide what a mark, statement or action means."
+     },
+     {
+      "word": "constraints",
+      "definition": "Conditions that limit what can be done."
+     },
+     {
+      "word": "logistical",
+      "definition": "Relating to organising, moving or setting up people or materials."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Which barrier was the system designed to address in 1960?",
+      "options": [
+       "Some citizens had trouble hearing instructions.",
+       "Some citizens had no polling station nearby.",
+       "Some citizens could find written ballots difficult to use."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "What does the bell tell officials?",
+      "options": [
+       "It tells them the voter has cast a vote.",
+       "It reveals the candidate the voter chose.",
+       "It tells them how many people have registered."
+      ],
+      "answer": 0
+     },
+     {
+      "question": "What complication can arise when more candidates stand for election?",
+      "options": [
+       "Voters need to learn to use electronic devices.",
+       "Officials need to interpret more handwritten votes.",
+       "Officials need more drums and space for them."
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/the-gambia-votes-with-glass-marbles/level-3/58a7b1d864eac99a36b48203f66c3db2cb7157b3359a557ce7a70900000df65b.mp3"
+   }
+  }
+ },
+ {
+  "slug": "people-can-book-robot-guide-dogs-in-suzhou",
+  "title": "People Can Book Robot Guide Dogs in Suzhou",
+  "summary": "The four-legged robots help people with vision loss get around.",
+  "date": 1796860800000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/people-can-book-robot-guide-dogs-in-suzhou/revision-v3-5661e6b4490c2255118f402ccbeb622b510991762975a329575914224822bd27.png",
+  "originalUrl": "https://english.news.cn/20261203/7544ed67408e4b4b991317fc9a48af80/c.html",
+  "reads": 1577,
+  "levels": {
+   "1": {
+    "content": "In Suzhou, China, people can book a robot guide dog with a phone app. A guide dog helps people who cannot see well get around. The robot has four legs. Its name is Xiaosu. People can talk to it, and it can speak to them.\n\nXiaosu can find things in its way. It can take a different path to go around them. In a test, Xiaosu helped a person get to a bus stop.\n\nThe robot needs power to work. Busy streets can be hard for it. People may use robots like Xiaosu as another way to get around. They can still use guide dogs or white canes.",
+    "vocabulary": [
+     {
+      "word": "book",
+      "definition": "To ask to use something at a later time."
+     },
+     {
+      "word": "path",
+      "definition": "The way you go from one place to another."
+     },
+     {
+      "word": "power",
+      "definition": "Energy that makes a machine work."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "How can people book Xiaosu?",
+      "options": [
+       "They can use a phone app.",
+       "They can send a letter.",
+       "They can speak to a bus driver."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/people-can-book-robot-guide-dogs-in-suzhou/level-1/6deae6b805381b497f45287aa3604bf65900a957e8b2526ed6ed76aadb103459.mp3"
+   },
+   "2": {
+    "content": "In Suzhou, China, people with vision loss can book a four-legged robot called Xiaosu through a phone app. Xinhua reported on December 3 that dozens of the robots were available to book. In a demonstration, Xiaosu guided a resident from an activity centre to a nearby bus stop.\n\nThe robot uses cameras and sensors to understand what is around it. One sensor system, called lidar, uses laser light to measure distances and build a 3D map. If Xiaosu detects an obstacle, it can change its route and give spoken directions.\n\nAccording to the China Disabled Persons’ Federation, about 17.3 million people in China have a visual impairment, while only around 400 trained guide dogs are working nationwide. Not everyone with vision loss needs one, and training a guide dog can take about two years.\n\nSharing robots could make them easier to access, since users do not have to buy one. Robots still need reliable batteries and regular maintenance. They could give people another way to travel alongside options such as guide dogs and white canes.2",
+    "vocabulary": [
+     {
+      "word": "demonstration",
+      "definition": "An event that shows how something works in practice."
+     },
+     {
+      "word": "sensors",
+      "definition": "Devices that detect or measure things in the area around them."
+     },
+     {
+      "word": "obstacle",
+      "definition": "Something in the way that makes it hard to move forward."
+     },
+     {
+      "word": "maintenance",
+      "definition": "Regular work that keeps equipment in good condition."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What does Xiaosu’s lidar system do?",
+      "options": [
+       "It connects the robot to the booking app.",
+       "It measures distances to build a 3D map.",
+       "It takes voice commands from the user."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "How could the shared service make Xiaosu easier to access?",
+      "options": [
+       "People could trade in their white canes for robots.",
+       "People could take a robot home as their own.",
+       "People could use a robot without buying one."
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/people-can-book-robot-guide-dogs-in-suzhou/level-2/773b0ddb8f6e093ea7a46a7fa91463fff183f10b5e7e7bb15cf7bcb639abb172.mp3"
+   },
+   "3": {
+    "content": "$28",
+    "vocabulary": [
+     {
+      "word": "impairments",
+      "definition": "Conditions that reduce how well a person can use a physical or mental ability."
+     },
+     {
+      "word": "accessible",
+      "definition": "Designed so that people, including those with disabilities, can use it."
+     },
+     {
+      "word": "navigate",
+      "definition": "To find and follow a way through a place."
+     },
+     {
+      "word": "complement",
+      "definition": "To work well alongside something and add to what it can do."
+     },
+     {
+      "word": "independence",
+      "definition": "The ability to manage daily life and make choices with less help from others."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Why is it hard to increase the supply of traditional guide dogs quickly?",
+      "options": [
+       "Guide dogs can only be trained near activity centres.",
+       "It can take about two years to train one.",
+       "Shared services limit how many dogs can be trained."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "How could sharing the robots benefit developers?",
+      "options": [
+       "It could allow them to predict changes in the weather.",
+       "It could let them gather feedback from users.",
+       "It could remove the need to test the robots in crowds."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "What will determine whether the service helps users become more independent?",
+      "options": [
+       "Whether users switch entirely from white canes to robots.",
+       "Whether it has more robots than China has guide dogs.",
+       "Whether it is safe, affordable and practical for everyday trips."
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/people-can-book-robot-guide-dogs-in-suzhou/level-3/3b4b5cb6d4c121b5c74839c7bd9c2fe7687e5d4e533500235b951acd7cd28063.mp3"
+   }
+  }
+ },
+ {
   "slug": "which-words-were-hard-to-pronounce-in-2026",
   "title": "Which Words Were Hard to Pronounce in 2026?",
   "summary": "Babbel’s annual list includes a legal word, a waterway and several names.",
