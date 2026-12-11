@@ -1,5 +1,279 @@
 [
  {
+  "slug": "russias-first-homegrown-bananas-go-on-sale",
+  "title": "Russia's First Homegrown Bananas Go on Sale",
+  "summary": "A Moscow supermarket received 150 kilograms of bananas grown in greenhouses near Sochi.",
+  "date": 1796976000000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/1796654088385-cover.png",
+  "originalUrl": "https://www.magnit.com/ru/media/press-releases/pokupateli-magnita-pervymi-smogut-poprobovat-vyrashchennye-v-rossii-banany/?utm_source=chatgpt.com",
+  "reads": 850,
+  "levels": {
+   "1": {
+    "content": "On December 4, a Magnit supermarket in central Moscow had bananas grown in Russia for sale. It was the first time bananas grown in Russia reached shops. The shop got 150 kilograms to sell. People could try them and compare them with bananas from other countries.\n\nThe fruit came from near Sochi, a city in southern Russia. Growers used buildings called greenhouses to keep the plants warm. Bananas need warmth to grow well. Even near Sochi, it is too cool to grow them outside all year.\n\nFor now, this is a small test. Russia buys a lot of bananas from other countries. No one knows yet if local shops will sell Russian bananas regularly.",
+    "vocabulary": [
+     {
+      "word": "compare",
+      "definition": "To look at two things and see how they are the same or different."
+     },
+     {
+      "word": "greenhouses",
+      "definition": "Buildings where plants can grow in warm air."
+     },
+     {
+      "word": "regularly",
+      "definition": "Often or at times that repeat."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Where did the bananas grow?",
+      "options": [
+       "In fields near Moscow.",
+       "In greenhouses near Sochi.",
+       "In gardens in central Moscow."
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/russias-first-homegrown-bananas-go-on-sale/level-1/2d1eafb518c8f1613ea0023e37722ec3b3ac8991ed0c172d246306d97c1cd40c.mp3"
+   },
+   "2": {
+    "content": "On December 4, Russian supermarket chain Magnit announced that Russia's first commercially grown bananas had gone on sale. A shop in central Moscow received a trial shipment of 150 kilograms. Shoppers could buy the fruit and compare it with imported bananas.\n\nThe bananas were grown in greenhouses near Sochi on Russia's southern coast. Sochi has mild weather, but conditions outdoors are too cool for reliable banana growing throughout the year. Companies built three large greenhouses for the experiment, which is supported by Russia's Ministry of Agriculture. Growers can control the heat and moisture inside. They gathered their first harvest in November.\n\nRussia imports up to 1.5 million tonnes of bananas a year, mostly from Ecuador. Growing them closer to shoppers could shorten the journey to stores. But building and heating greenhouses can be expensive. The small trial gives growers a chance to see whether they can produce fruit that people like at a price they are willing to pay.",
+    "vocabulary": [
+     {
+      "word": "shipment",
+      "definition": "A quantity of goods sent together from one place to another."
+     },
+     {
+      "word": "imported",
+      "definition": "Brought into a country from another country to be sold or used."
+     },
+     {
+      "word": "reliable",
+      "definition": "Able to work well consistently or when needed."
+     },
+     {
+      "word": "harvest",
+      "definition": "The crop collected when it is ready."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Why did the project use greenhouses near Sochi?",
+      "options": [
+       "The growers needed somewhere to store imported bananas.",
+       "Shoppers wanted bananas from a different variety.",
+       "Outdoor conditions were too cool for dependable year-round growing."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "What could make the local bananas expensive to grow?",
+      "options": [
+       "The cost of selling fruit in larger batches.",
+       "The cost of building and heating greenhouses.",
+       "The cost of bringing bananas from Ecuador."
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/russias-first-homegrown-bananas-go-on-sale/level-2/b7adc477704fb3b7c601dc382be7e64a848a32774058a71665be767b052acbdb.mp3"
+   },
+   "3": {
+    "content": "On December 4, supermarket chain Magnit announced that Russia's first commercially grown bananas had gone on sale at a shop in central Moscow. The 150-kilogram shipment was a trial, allowing shoppers to compare the locally grown fruit with imports. The bananas belong to the Cavendish group, which includes varieties already familiar to supermarket shoppers.\n\nThe first harvest took place in November near Sochi, between the Black Sea and the Caucasus Mountains. Although the region has a mild, subtropical climate, growers cannot count on outdoor conditions warm enough for year-round commercial production. Companies built three large greenhouses for the experiment, with support from Russia's Ministry of Agriculture. In those greenhouses, growers can adjust temperature, humidity and irrigation to suit the plants.\n\nRussia imports up to 1.5 million tonnes of bananas annually, with Ecuador supplying the majority. Domestic cultivation could shorten transport distances and reduce reliance on foreign suppliers. Yet the cost of building, heating and operating greenhouses may offset the advantage of a shorter journey. Growers in tropical countries can rely on natural warmth. For the Russian project, the trial is a way to gauge whether the fruit can compete on price and taste. Any expansion would also require weighing energy use, production costs and consumer demand.",
+    "vocabulary": [
+     {
+      "word": "subtropical",
+      "definition": "Typical of the generally warm regions bordering the tropics."
+     },
+     {
+      "word": "humidity",
+      "definition": "The amount of water vapour in the air."
+     },
+     {
+      "word": "irrigation",
+      "definition": "The controlled supply of water to crops."
+     },
+     {
+      "word": "cultivation",
+      "definition": "The process of preparing land or conditions and growing crops."
+     },
+     {
+      "word": "offset",
+      "definition": "To partly or fully cancel out an effect or advantage."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What does the article say about the Cavendish group?",
+      "options": [
+       "It was developed for Russia's greenhouse trial.",
+       "It includes only bananas grown in tropical countries.",
+       "It includes varieties already familiar to shoppers."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "Why might a shorter journey fail to give local growers a cost advantage?",
+      "options": [
+       "Imported bananas travel a shorter distance to Moscow.",
+       "Greenhouse costs could cancel out that advantage.",
+       "A shorter journey makes the fruit need more irrigation."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "What would growers need to weigh before expanding the project?",
+      "options": [
+       "Energy use, production costs and consumer demand.",
+       "Transport distances, harvest dates and the number of existing greenhouses.",
+       "Regional climate, the varieties available and the size of the first shipment."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/russias-first-homegrown-bananas-go-on-sale/level-3/3184edf71aeabe5b6fd783f2f211dab4f28c96dc417b46e1d4340f4f3e07f192.mp3"
+   }
+  }
+ },
+ {
+  "slug": "electric-cars-outsell-petrol-cars-in-the-eu",
+  "title": "Electric Cars Outsell Petrol Cars in the EU",
+  "summary": "Fully electric cars led petrol-only cars over 12 months for the first time.",
+  "date": 1796947200000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/1796355637242-cover.png",
+  "originalUrl": "https://ember-energy.org/latest-updates/fully-electric-cars-outsell-petrol-in-the-eu-over-a-whole-year-for-the-first-time/?utm_source=chatgpt.com",
+  "reads": 1180,
+  "levels": {
+   "1": {
+    "content": "A group called Ember studied new cars in the European Union, or EU. It looked at the 12 months from November 2025 to October 2026. About 2.6 million new cars ran only on electricity. About 2.5 million ran only on petrol, a fuel for cars. This was the first time electric cars came ahead of petrol cars over a full year.\n\nThere are also hybrid cars. A hybrid car uses electricity and fuel. Ember counted those cars in a separate group.\n\nThe numbers count new cars that went on the official list. Older cars are still on the road. The study did not count all the cars people drive today.",
+    "vocabulary": [
+     {
+      "word": "electricity",
+      "definition": "Energy that can make a car move or a light turn on."
+     },
+     {
+      "word": "petrol",
+      "definition": "A fuel that many cars use."
+     },
+     {
+      "word": "hybrid",
+      "definition": "A car that has an electric motor and a fuel engine."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What did Ember count?",
+      "options": [
+       "All cars made in EU factories.",
+       "New cars on the official list.",
+       "All cars people drive today."
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/electric-cars-outsell-petrol-cars-in-the-eu/level-1/8133c878e3d2f2fb91465fa40cf3c469efe13d2f40d9feacafaa62c9c964687b.mp3"
+   },
+   "2": {
+    "content": "On December 2, energy research group Ember reported that fully electric cars had passed petrol-only cars in new EU registrations over a 12-month period for the first time. From November 2025 to October 2026, the EU registered about 2.6 million fully electric cars and 2.5 million petrol-only cars. These figures cover new cars entering the market. Older cars already on the road are outside that count.\n\nThe shift was uneven. Germany and France together accounted for 61% of the increase in fully electric car registrations. Petrol-only cars were still ahead of fully electric cars in Italy, Spain and Poland. Conventional hybrids, which use both an electric motor and a fuel engine, form a separate category. The European Automobile Manufacturers' Association says they led the new-car market in the first ten months of 2026.\n\nBuyers now have more affordable models to choose from, and charging networks are expanding. For drivers who cannot charge at home, access to a charging station can still shape their decision.",
+    "vocabulary": [
+     {
+      "word": "registrations",
+      "definition": "Official records of new cars added to the vehicle register."
+     },
+     {
+      "word": "uneven",
+      "definition": "Happening at different speeds or to different degrees in different places."
+     },
+     {
+      "word": "affordable",
+      "definition": "Cheap enough for people to be able to buy."
+     },
+     {
+      "word": "expanding",
+      "definition": "Growing or reaching more places."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What did Germany and France contribute to the EU figures?",
+      "options": [
+       "Most of the increase in fully electric registrations.",
+       "Most of the new conventional hybrid registrations.",
+       "Most of the drop in petrol-only registrations."
+      ],
+      "answer": 0
+     },
+     {
+      "question": "Which category led new-car registrations in the first ten months of 2026?",
+      "options": [
+       "Conventional hybrid cars.",
+       "Fully electric cars.",
+       "Petrol-only cars."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/electric-cars-outsell-petrol-cars-in-the-eu/level-2/6c4d0c96f5fac465d8d546c97da1787e76daeefce0cc7a17db5f35ab106d8506.mp3"
+   },
+   "3": {
+    "content": "In figures released on December 2, energy research organisation Ember reported a milestone for the EU car market. Between November 2025 and October 2026, about 2.6 million battery-electric cars and 2.5 million petrol-only cars were registered, representing 23% and 22% of new registrations respectively. It was the first time battery-electric cars had led that comparison over a full year. Registrations rose 49% for battery-electric cars and fell 20% for petrol-only models compared with the previous 12 months.\n\nThe transition remains uneven. Germany and France accounted for 61% of the growth in battery-electric registrations, while petrol-only models still led the local comparison in Italy, Spain and Poland. Conventional hybrids are counted separately. According to the European Automobile Manufacturers' Association, they were the largest category in the first ten months of 2026, at 36%. The registration figures describe new cars entering the market. The millions of older petrol and diesel cars on the road will take years to replace.\n\nMore affordable models and expanding charging infrastructure may encourage buyers. Running costs depend partly on local electricity and petrol prices, and fewer moving parts can reduce some maintenance costs. Ember says the shift could also reduce reliance on imported oil. The environmental benefits depend partly on how electricity is generated and how batteries are produced and recycled.",
+    "vocabulary": [
+     {
+      "word": "milestone",
+      "definition": "An important point reached during a longer process of change."
+     },
+     {
+      "word": "respectively",
+      "definition": "In the same order as the people or things already mentioned."
+     },
+     {
+      "word": "transition",
+      "definition": "The process of moving from one system or condition to another."
+     },
+     {
+      "word": "infrastructure",
+      "definition": "The facilities and networks needed to support an activity."
+     },
+     {
+      "word": "maintenance",
+      "definition": "Work done to keep a machine or vehicle in good condition."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Which conclusion does Ember's 12-month comparison support?",
+      "options": [
+       "Battery-electric registrations surpassed all cars with a fuel engine combined.",
+       "Battery-electric registrations passed petrol-only registrations.",
+       "Battery-electric cars became the most common cars on EU roads."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "What can make a fully electric car cheaper to maintain?",
+      "options": [
+       "Fewer moving parts.",
+       "Lower local electricity prices.",
+       "A larger choice of affordable models."
+      ],
+      "answer": 0
+     },
+     {
+      "question": "What does the article say can affect the environmental benefits of the transition?",
+      "options": [
+       "The size of the conventional hybrid market in the first ten months of 2026.",
+       "The countries responsible for most of the growth in registrations.",
+       "How electricity is generated and how batteries are made and recycled."
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/electric-cars-outsell-petrol-cars-in-the-eu/level-3/6e4d6fec3df9a25bae288e376029a984c6c50d6a024cbdb270ff64a60684dfe2.mp3"
+   }
+  }
+ },
+ {
   "slug": "the-gambia-votes-with-glass-marbles",
   "title": "The Gambia Votes With Glass Marbles",
   "summary": "A bell rings when a voter drops a marble into a candidate's drum.",
